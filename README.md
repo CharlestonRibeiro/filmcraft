@@ -1,232 +1,221 @@
-<p align="center">
-  <a href="https://getartcraft.com/">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="docs/brand/artcraft-logo-white.svg">
-      <img alt="ArtCraft" src="docs/brand/artcraft-logo.svg" width="200">
-    </picture>
-  </a>
-</p>
-
-
 <h1 align="center">FilmCraft</h1>
 
 <p align="center">
-  <b>Video editing, color and sound; an open-source, clean-room reimplementation of Adobe Premiere Pro, rebuilt in pure Rust.</b>
+  <b>Edição de vídeo, cor e som: uma reimplementação clean-room e de código aberto do Adobe Premiere Pro, refeita em Rust puro.</b>
 </p>
 
 <p align="center">
-  An open-source, clean-room take on the Adobe Premiere Pro workflow: native on macOS, Windows and Linux, and in the browser via WebAssembly.<br>
-  By the ArtCraft team.
+  Uma versão de código aberto e clean-room do fluxo de trabalho do Adobe Premiere Pro: nativa no macOS, Windows e Linux, e no navegador via WebAssembly.<br>
+  Da equipe ArtCraft.
 </p>
 
 <p align="center">
-  <a href="#license-and-credits"><img alt="License: MIT OR Apache-2.0" src="https://img.shields.io/badge/license-MIT%20%7C%20Apache--2.0-8b5cf6"></a>
-  <img alt="Written in pure Rust" src="https://img.shields.io/badge/pure-Rust-6a3fd6?logo=rust&logoColor=white">
-  <img alt="Runs on macOS, Windows and Linux" src="https://img.shields.io/badge/runs%20on-macOS%20%7C%20Windows%20%7C%20Linux-8b5cf6">
-  <a href="#status"><img alt="Status: young and moving fast" src="https://img.shields.io/badge/status-young%20and%20moving%20fast-6a3fd6"></a>
+  <a href="#licença-e-créditos"><img alt="Licença: MIT OU Apache-2.0" src="https://img.shields.io/badge/license-MIT%20%7C%20Apache--2.0-8b5cf6"></a>
+  <img alt="Escrito em Rust puro" src="https://img.shields.io/badge/pure-Rust-6a3fd6?logo=rust&logoColor=white">
+  <img alt="Roda no macOS, Windows e Linux" src="https://img.shields.io/badge/runs%20on-macOS%20%7C%20Windows%20%7C%20Linux-8b5cf6">
+  <a href="#status"><img alt="Status: novo e evoluindo rápido" src="https://img.shields.io/badge/status-young%20and%20moving%20fast-6a3fd6"></a>
 </p>
 
-<p align="center">
-  <a href="https://discord.gg/artcraft"><img alt="Join the ArtCraft community on Discord" src="https://img.shields.io/badge/Join%20us%20on%20Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" height="40"></a>
-</p>
+> [!NOTE]
+> **Cópia privada** de [storytold/filmcraft](https://github.com/storytold/filmcraft), com o README traduzido para o português. O projeto original é mantido pela equipe ArtCraft.
 
 <p align="center">
-  <a href="https://getartcraft.com/apps/filmcraft"><b>FilmCraft on getartcraft.com</b></a> ·
+  <a href="https://getartcraft.com/apps/filmcraft"><b>FilmCraft no getartcraft.com</b></a> ·
   <a href="https://getartcraft.com/">ArtCraft</a> ·
-  <a href="https://getartcraft.com/apps">All Crafting Apps</a>
+  <a href="https://getartcraft.com/apps">Todos os Crafting Apps</a>
 </p>
 
 <br>
 
 <p align="center">
-  <img src="docs/images/filmcraft-hero.png" alt="FilmCraft in the Color workspace, mid-way through an Apollo 11 documentary cut from NASA footage: the Program monitor on the Saturn V clearing the launch tower with a Launch Complex 39A lower third and an air-to-ground subtitle, Effect Controls with Lumetri and Scale keyframes on the shot, the Lumetri Color panel, bins of NASA selects, and a timeline with 49 picture cuts, B-roll, titles, a caption track, mission audio, a ducked music bed, named markers, a rendered section and live loudness meters" width="100%">
+  <img src="docs/images/filmcraft-hero.png" alt="FilmCraft no espaço de trabalho Cor, no meio da montagem de um documentário sobre a Apollo 11 feito com imagens da NASA: o monitor de Programa mostra o Saturn V deixando a torre de lançamento com um letreiro do Complexo de Lançamento 39A e uma legenda ar-terra, Controles de Efeito com quadros-chave de Lumetri e Escala, o painel Cor Lumetri, compartimentos com seleções da NASA e uma linha do tempo com 49 cortes de imagem, B-roll, títulos, uma faixa de legendas, áudio da missão, uma trilha musical com ducking, marcadores nomeados, um trecho renderizado e medidores de loudness ao vivo" width="100%">
 </p>
 
-<p align="center"><sub><i>Apollo 11 - Tranquility</i>: a three-minute documentary edit of NASA's 1969 launch, landing and moonwalk film, with subtitles from the mission transcript. Every frame in these screenshots comes from public-domain footage, decoded, composited and graded by FilmCraft's own code.</sub></p>
+<p align="center"><sub><i>Apollo 11 - Tranquility</i>: uma montagem documental de três minutos do filme da NASA de 1969 sobre o lançamento, o pouso e a caminhada na Lua, com legendas da transcrição da missão. Cada quadro destas capturas vem de imagens de domínio público, decodificadas, compostas e corrigidas pelo próprio código do FilmCraft.</sub></p>
 
 > [!NOTE]
-> **ArtCraft is a community of artists from all walks of life.** Digital, generative, music,
-> games &mdash; if you make things, you're one of us. **[Come say hi on Discord](https://discord.gg/artcraft).**
+> **A ArtCraft é uma comunidade de artistas de todos os tipos.** Digital, generativa, música,
+> games &mdash; se você cria coisas, você é um de nós. **[Venha dar um oi no Discord](https://discord.gg/artcraft).**
 
 <p align="center">
-  <a href="#edit">Edit</a> ·
-  <a href="#color">Color</a> ·
-  <a href="#effects-and-motion">Effects</a> ·
-  <a href="#audio">Audio</a> ·
-  <a href="#titles-and-captions">Titles</a> ·
-  <a href="#formats-and-codecs">Formats</a> ·
-  <a href="#export">Export</a> ·
-  <a href="#interchange">Interchange</a> ·
-  <a href="#built-for-agents">Agents</a> ·
-  <a href="#get-started">Get started</a> ·
+  <a href="#edição">Edição</a> ·
+  <a href="#cor">Cor</a> ·
+  <a href="#efeitos-e-movimento">Efeitos</a> ·
+  <a href="#áudio">Áudio</a> ·
+  <a href="#títulos-e-legendas">Títulos</a> ·
+  <a href="#formatos-e-codecs">Formatos</a> ·
+  <a href="#exportação">Exportação</a> ·
+  <a href="#intercâmbio">Intercâmbio</a> ·
+  <a href="#feito-para-agentes">Agentes</a> ·
+  <a href="#primeiros-passos">Primeiros passos</a> ·
   <a href="#downloads">Downloads</a> ·
-  <a href="#documentation">Docs</a> ·
+  <a href="#documentação">Docs</a> ·
   <a href="#status">Status</a>
 </p>
 
 <br>
 
-FilmCraft is a non-linear editor for people who know Premiere: the same panels, workspaces, tools and shortcuts, so your hands already know where everything is. Underneath, it is new from the bitstream up. The H.264, HEVC, ProRes and AAC codecs are our own, written in Rust from the public specifications. A GPU compositor works in linear light. Frame math runs on exact integer time, so edits never drift. And every action in the app is a command that an AI agent can drive as precisely as you can.
+O FilmCraft é um editor não linear para quem conhece o Premiere: os mesmos painéis, espaços de trabalho, ferramentas e atalhos, então suas mãos já sabem onde está tudo. Por baixo, ele é novo desde o bitstream. Os codecs H.264, HEVC, ProRes e AAC são nossos, escritos em Rust a partir das especificações públicas. Um compositor em GPU trabalha em luz linear. Os cálculos de quadros usam tempo inteiro exato, então as edições nunca escorregam. E toda ação no app é um comando que um agente de IA pode executar com a mesma precisão que você.
 
 <br>
 
-## Edit
+## Edição
 
 <p align="center">
-  <img src="docs/images/filmcraft-assembly.png" alt="Assembly workspace: bins of film thumbnails, Carnival of Souls in the Source monitor, a Night of the Living Dead cemetery shot in the Program monitor, and the trailer on a three-track timeline with a Chopin score on A2 and loudness meters" width="100%">
+  <img src="docs/images/filmcraft-assembly.png" alt="Espaço de trabalho Montagem: compartimentos com miniaturas de filmes, Carnival of Souls no monitor de Origem, uma cena de cemitério de A Noite dos Mortos-Vivos no monitor de Programa e o trailer em uma linha do tempo de três faixas com uma trilha de Chopin em A2 e medidores de loudness" width="100%">
 </p>
 
-<p align="center"><sub>The Assembly workspace, cutting a trailer for <i>Night of the Living Dead</i> (1968) with an insert from <i>Carnival of Souls</i> (1962).</sub></p>
+<p align="center"><sub>O espaço de trabalho Montagem, cortando um trailer de <i>A Noite dos Mortos-Vivos</i> (1968) com um inserto de <i>Carnival of Souls</i> (1962).</sub></p>
 
-**A timeline you already know.** Source and Program monitors, bins with thumbnails, a multi-track timeline with patch and target buttons, sync locks and linked selection. The Editing, Assembly, Color, Effects and Audio workspaces are all there, and every panel docks wherever you want it.
+**Uma linha do tempo que você já conhece.** Monitores de Origem e de Programa, compartimentos com miniaturas, uma linha do tempo com várias faixas, botões de patch e destino, bloqueios de sincronia e seleção vinculada. Os espaços de trabalho Edição, Montagem, Cor, Efeitos e Áudio estão todos lá, e cada painel pode ser encaixado onde você quiser.
 
-- **Three-point editing.** Mark In and Out in the Source monitor, then insert (`,`) or overwrite (`.`) onto the patched tracks. Lift (`;`) and extract (`'`) take ranges back out.
-- **Every trim.** Ripple, roll, slip, slide, rate stretch and razor tools. Trim mode selects edit points as ripple, roll or trim, nudges them a frame at a time (`⌥←` `⌥→`, ×5 with `⇧`), toggles the trim type with `⌃T` and extends them to the playhead with `E`. `Q` and `W` ripple-trim to the playhead. The **Trim Monitor** shows both sides of the edit, and **dynamic trimming** trims live while it plays: `L` forward, `J` back, `K` to stop and commit as one undo step.
-- **Exact time.** Every edit is computed on integer ticks: 254,016,000,000 per second, which divides evenly by every common frame rate and sample rate. 23.976, 29.97 drop-frame and 59.94 are exact, not approximate.
-- **The details pros rely on.** Markers with colours, names and durations; export sequence review notes with **Markers ▸ Export Markers as CSV…**; add edit (`⌘K`) on one or all tracks; nesting; copy, paste and paste insert; ripple delete and close gap; snapping; unlimited undo with a History panel.
-- **Your keys.** A Keyboard Shortcuts editor (`⌥⌘K`) with a drawn keyboard, panel-specific shortcuts, conflict warnings and presets for FilmCraft, Premiere Pro, Final Cut Pro and Avid key layouts.
-- **Never lose work.** Saves are atomic, auto-save keeps a rolling set of versions, and a crash-recovery journal written about a second after each edit brings back unsaved changes after a crash or power cut.
+- **Edição de três pontos.** Marque Entrada e Saída no monitor de Origem e depois insira (`,`) ou sobrescreva (`.`) nas faixas de destino. Levantar (`;`) e extrair (`'`) retiram trechos.
+- **Todo tipo de ajuste.** Ferramentas de ondulação, rolagem, deslize, deslizamento, alongamento de taxa e lâmina. O modo de ajuste seleciona pontos de edição como ondulação, rolagem ou ajuste, move-os um quadro por vez (`⌥←` `⌥→`, ×5 com `⇧`), alterna o tipo de ajuste com `⌃T` e estende até o indicador de reprodução com `E`. `Q` e `W` fazem ajuste com ondulação até o indicador. O **Monitor de Ajuste** mostra os dois lados da edição, e o **ajuste dinâmico** ajusta ao vivo durante a reprodução: `L` para frente, `J` para trás, `K` para parar e confirmar como uma única etapa de desfazer.
+- **Tempo exato.** Toda edição é calculada em ticks inteiros: 254.016.000.000 por segundo, número que se divide exatamente por todas as taxas de quadros e de amostragem comuns. 23,976, 29,97 drop-frame e 59,94 são exatos, não aproximados.
+- **Os detalhes em que os profissionais confiam.** Marcadores com cores, nomes e durações; exportar notas de revisão da sequência com **Marcadores ▸ Exportar Marcadores como CSV…**; adicionar edição (`⌘K`) em uma ou em todas as faixas; aninhamento; copiar, colar e colar inserindo; excluir com ondulação e fechar lacuna; ajuste magnético; desfazer ilimitado com painel Histórico.
+- **Seus atalhos.** Um editor de Atalhos de Teclado (`⌥⌘K`) com teclado desenhado, atalhos por painel, avisos de conflito e predefinições para os layouts do FilmCraft, Premiere Pro, Final Cut Pro e Avid.
+- **Nunca perca trabalho.** Os salvamentos são atômicos, o salvamento automático mantém um conjunto rotativo de versões, e um diário de recuperação gravado cerca de um segundo após cada edição traz de volta alterações não salvas depois de uma falha ou queda de energia.
 
 <p align="center">
-  <img src="docs/images/filmcraft-timeline.png" alt="Timeline close-up: Night of the Living Dead shots with dissolves on V1, a Carnival of Souls insert on V2, the Chopin nocturne as a green waveform on A2, coloured markers along the ruler, and the loudness meter reading momentary, short-term, integrated and true-peak values" width="100%">
+  <img src="docs/images/filmcraft-timeline.png" alt="Detalhe da linha do tempo: cenas de A Noite dos Mortos-Vivos com dissolvências em V1, um inserto de Carnival of Souls em V2, o noturno de Chopin como forma de onda verde em A2, marcadores coloridos na régua e o medidor de loudness com valores momentâneo, de curto prazo, integrado e de pico real" width="100%">
 </p>
 
-<p align="center"><sub>Up close: dissolves, an insert on V2, the score on A2, coloured markers, and the loudness meters on the right.</sub></p>
+<p align="center"><sub>De perto: dissolvências, um inserto em V2, a trilha em A2, marcadores coloridos e os medidores de loudness à direita.</sub></p>
 
 <br>
 
-## Color
+## Cor
 
 <p align="center">
-  <img src="docs/images/filmcraft-color.png" alt="Color workspace on Charade (1963): Cary Grant and Audrey Hepburn in the Program monitor, the waveform and vectorscope on the left, and the trailer bins and timeline below" width="100%">
+  <img src="docs/images/filmcraft-color.png" alt="Espaço de trabalho Cor em Charada (1963): Cary Grant e Audrey Hepburn no monitor de Programa, a forma de onda e o vetorscópio à esquerda, e os compartimentos e a linha do tempo do trailer abaixo" width="100%">
 </p>
 
-<p align="center"><sub>The Color workspace on <i>Charade</i> (1963), with live scopes beside the Program monitor.</sub></p>
+<p align="center"><sub>O espaço de trabalho Cor em <i>Charada</i> (1963), com escopos ao vivo ao lado do monitor de Programa.</sub></p>
 
-**A complete Lumetri-style grading panel**, in the order a colourist works:
+**Um painel completo de correção de cor no estilo Lumetri**, na ordem em que um colorista trabalha:
 
-- **Basic Correction:** temperature and tint, exposure, contrast, highlights, shadows, whites, blacks, saturation.
-- **Creative:** eight built-in looks with an intensity control, plus faded film, sharpen and vibrance. The looks are colour transforms written in code, not LUT files.
-- **Curves:** an RGB curve editor with monotone-cubic interpolation (no overshoot), and hue vs saturation, hue vs hue, hue vs luma, luma vs saturation and saturation vs saturation.
-- **Color Wheels:** shadow, midtone and highlight wheels, each with its own lightness control.
-- **HSL Secondary:** key a colour by hue, saturation and luma, view the key as a matte, and correct only what you selected.
-- **Vignette:** amount, midpoint, roundness and feather.
+- **Correção Básica:** temperatura e matiz, exposição, contraste, realces, sombras, brancos, pretos, saturação.
+- **Criativo:** oito looks nativos com controle de intensidade, além de filme desbotado, nitidez e vibração. Os looks são transformações de cor escritas em código, não arquivos LUT.
+- **Curvas:** um editor de curva RGB com interpolação cúbica monotônica (sem ultrapassagem), e matiz x saturação, matiz x matiz, matiz x luma, luma x saturação e saturação x saturação.
+- **Rodas de Cor:** rodas de sombras, tons médios e realces, cada uma com seu próprio controle de luminosidade.
+- **HSL Secundário:** isole uma cor por matiz, saturação e luma, veja a seleção como máscara e corrija só o que você selecionou.
+- **Vinheta:** quantidade, ponto médio, arredondamento e difusão.
 
 <table>
   <tr>
     <td width="34%" valign="top" align="center">
-      <img src="docs/images/filmcraft-lumetri.png" alt="The Lumetri Color panel on Charade (1963): Basic Correction sliders with coloured temperature and tint tracks, collapsed Creative and Curves sections, shadow, midtone and highlight colour wheels, and HSL Secondary and Vignette toggles"><br>
-      <sub><b>The Lumetri Color panel.</b> Basic Correction, Color Wheels and every other section, each with its own on/off switch.</sub>
+      <img src="docs/images/filmcraft-lumetri.png" alt="O painel Cor Lumetri em Charada (1963): controles de Correção Básica com faixas coloridas de temperatura e matiz, seções Criativo e Curvas recolhidas, rodas de cor de sombras, tons médios e realces, e chaves de HSL Secundário e Vinheta"><br>
+      <sub><b>O painel Cor Lumetri.</b> Correção Básica, Rodas de Cor e todas as outras seções, cada uma com sua própria chave liga/desliga.</sub>
     </td>
     <td width="66%" valign="top" align="center">
-      <img src="docs/images/filmcraft-scopes.png" alt="Lumetri Scopes: a green luma waveform and a vectorscope of a Charade (1963) frame"><br>
-      <sub><b>Scopes that tell the truth.</b> The waveform and vectorscope are computed from the graded frame. All grading happens in linear light, in 32-bit float.</sub>
+      <img src="docs/images/filmcraft-scopes.png" alt="Escopos Lumetri: uma forma de onda de luma verde e um vetorscópio de um quadro de Charada (1963)"><br>
+      <sub><b>Escopos que dizem a verdade.</b> A forma de onda e o vetorscópio são calculados a partir do quadro corrigido. Toda a correção acontece em luz linear, em float de 32 bits.</sub>
     </td>
   </tr>
 </table>
 
 <br>
 
-## Effects and motion
+## Efeitos e movimento
 
 <p align="center">
-  <img src="docs/images/filmcraft-effects.png" alt="Effects workspace: Effect Controls with Motion, Opacity, Time Remapping and Lumetri Color, NASA's Earth Views from the ISS in the Program monitor, and the Effects browser open on the Dissolve transitions" width="100%">
+  <img src="docs/images/filmcraft-effects.png" alt="Espaço de trabalho Efeitos: Controles de Efeito com Movimento, Opacidade, Remapeamento de Tempo e Cor Lumetri, Earth Views from the ISS da NASA no monitor de Programa e o navegador de Efeitos aberto nas transições de Dissolver" width="100%">
 </p>
 
-<p align="center"><sub>NASA's <i>Earth Views from the ISS</i> with a look applied, and the Effects browser open on the dissolves.</sub></p>
+<p align="center"><sub><i>Earth Views from the ISS</i>, da NASA, com um look aplicado e o navegador de Efeitos aberto nas dissolvências.</sub></p>
 
-- **Premiere 26's full Video Effects bin (93 effects in 16 folders), the Legacy bin and the obsolete effects old projects use, plus around 30 transitions.** Blurs (Bokeh, Focus, Compound), keys (Ultra Key, Track Matte), distortions (Corner Pin, Turbulent Displace, Warp Stabilizer), Lights & Glows, Immersive Video (VR) effects on equirectangular footage, Posterize Time, Echo and more. Cross dissolve, dip to black or white, film dissolve, wipes, irises, pushes, slides, zooms, page peel, cube spin and more.
-- **Motion and opacity on every clip:** position, scale, rotation, anchor point and anti-flicker, plus 26 blend modes.
-- **Keyframes like Premiere's:** linear, Bezier, auto and continuous Bezier, hold, ease in and ease out. Effect Controls shows a keyframe lane for every parameter under a time ruler with the playhead's handle, and each animated parameter opens into **value and velocity graphs** with draggable influence handles. Effect Controls and the Properties panel share the keyframe navigator (◀ ◆ ▶): add or remove the keyframe at the playhead, step to the previous or next one.
-- **A GPU compositor** built on wgpu (Metal, Vulkan, DirectX 12, WebGPU). It samples YUV straight from the decoder with footprint supersampling and blends in linear light. A CPU path renders the same frames, and the two are tested against each other.
+- **O compartimento completo de Efeitos de Vídeo do Premiere 26 (93 efeitos em 16 pastas), o compartimento Legado e os efeitos obsoletos que projetos antigos usam, além de cerca de 30 transições.** Desfoques (Bokeh, Foco, Composto), chaves (Ultra Key, Fosco de Faixa), distorções (Fixação de Canto, Deslocamento Turbulento, Estabilizador de Distorção), Luzes e Brilhos, efeitos de Vídeo Imersivo (VR) em imagens equirretangulares, Posterizar Tempo, Eco e mais. Dissolvência cruzada, fade para preto ou branco, dissolvência de filme, cortinas, íris, empurrar, deslizar, zoom, virar página, giro de cubo e mais.
+- **Movimento e opacidade em todo clipe:** posição, escala, rotação, ponto de ancoragem e antitremulação, além de 26 modos de mesclagem.
+- **Quadros-chave como os do Premiere:** linear, Bézier, Bézier automático e contínuo, retenção, suavizar entrada e suavizar saída. Os Controles de Efeito mostram uma faixa de quadros-chave para cada parâmetro sob uma régua de tempo com a alça do indicador de reprodução, e cada parâmetro animado se abre em **gráficos de valor e de velocidade** com alças de influência arrastáveis. Os Controles de Efeito e o painel Propriedades compartilham o navegador de quadros-chave (◀ ◆ ▶): adicione ou remova o quadro-chave no indicador, pule para o anterior ou o próximo.
+- **Um compositor em GPU** feito sobre wgpu (Metal, Vulkan, DirectX 12, WebGPU). Ele lê YUV direto do decodificador com superamostragem por área e mescla em luz linear. Um caminho em CPU renderiza os mesmos quadros, e um é testado contra o outro.
 
 <p align="center">
-  <img src="docs/images/filmcraft-keyframes.png" alt="Effect Controls with the value and velocity graphs of an eased Scale push-in on the Night of the Living Dead title card, the Program monitor showing the title over a country road, and the Properties panel with Transform and Crop" width="100%">
+  <img src="docs/images/filmcraft-keyframes.png" alt="Controles de Efeito com os gráficos de valor e velocidade de uma aproximação suavizada de Escala no cartão de título de A Noite dos Mortos-Vivos, o monitor de Programa mostrando o título sobre uma estrada rural e o painel Propriedades com Transformar e Cortar" width="100%">
 </p>
 
-<p align="center"><sub>An eased push-in on the title card: the value graph, the velocity graph and the Bezier influence handle.</sub></p>
+<p align="center"><sub>Uma aproximação suavizada no cartão de título: o gráfico de valor, o gráfico de velocidade e a alça de influência Bézier.</sub></p>
 
 <br>
 
-## Audio
+## Áudio
 
-- **Loudness meters to broadcast standards.** Momentary, short-term and integrated loudness and true peak to ITU-R BS.1770 and EBU R128, alongside the peak meters. Our integrated reading matches ffmpeg's `ebur128` filter to the tenth of a LU.
-- **Clip effects on our own DSP library:** parametric EQ, high-pass, low-pass and band-pass filters, dynamics, a true-peak limiter, delay, reverb, DeNoise, DeHummer, invert and pitch shift. Parameters can be keyframed. Effects stay continuous across scrubbing, playback and export, with latency compensated.
-- **Audio Track Mixer and Audio Clip Mixer:** faders, pan, mute, solo, five insert slots per track (pre- or post-fader), sends, submixes and a Mix track, all sample-accurate and latency-compensated. 24 tracks with three effects each mix about six times faster than real time on one core.
-- **Automation like a console:** Read, Latch, Touch and Write modes recorded live from the mixer during playback, shown and edited as track keyframes on the timeline. Plus the Audio Gain dialog (set, adjust, normalize) and constant-power crossfades.
-- **Audio-clock playback.** The sound card is the master clock, so picture follows sound and never the other way round.
+- **Medidores de loudness em padrões de broadcast.** Loudness momentâneo, de curto prazo e integrado e pico real conforme ITU-R BS.1770 e EBU R128, ao lado dos medidores de pico. Nossa leitura integrada bate com o filtro `ebur128` do ffmpeg até o décimo de LU.
+- **Efeitos de clipe na nossa própria biblioteca de DSP:** EQ paramétrico, filtros passa-alta, passa-baixa e passa-banda, dinâmica, limitador de pico real, delay, reverb, DeNoise, DeHummer, inverter e mudança de tom. Os parâmetros aceitam quadros-chave. Os efeitos continuam contínuos ao navegar, reproduzir e exportar, com latência compensada.
+- **Mixer de Faixas de Áudio e Mixer de Clipes de Áudio:** faders, pan, mudo, solo, cinco slots de inserção por faixa (pré ou pós-fader), envios, submixagens e uma faixa Mix, tudo com precisão de amostra e latência compensada. 24 faixas com três efeitos cada mixam cerca de seis vezes mais rápido que o tempo real em um núcleo.
+- **Automação como em uma mesa de som:** modos Ler, Travar, Tocar e Gravar registrados ao vivo do mixer durante a reprodução, mostrados e editados como quadros-chave na linha do tempo. Além da caixa Ganho de Áudio (definir, ajustar, normalizar) e crossfades de potência constante.
+- **Reprodução pelo relógio de áudio.** A placa de som é o relógio mestre, então a imagem segue o som, e nunca o contrário.
 
 <br>
 
-## Titles and captions
+## Títulos e legendas
 
-- **A real text engine:** OpenType shaping with kerning and ligatures, bidirectional text, line breaking, tracking and leading, drawn in linear light and sharp at any scale or rotation.
-- **Type, Shape and Pen tools** on the Program monitor: click to type, edit with a caret and selection, drag out rectangles, ellipses and paths. Graphic clips hold text and shape layers with fill, strokes, background and shadow, all keyframable, and edited in the Properties panel.
-- **Captions:** caption tracks in Subtitle, CEA-608, CEA-708 and Teletext formats; import and export SRT, WebVTT and SCC with frame-exact timing; edit captions in the Text panel and burn them into exports.
+- **Um motor de texto de verdade:** shaping OpenType com kerning e ligaduras, texto bidirecional, quebra de linha, espaçamento e entrelinha, desenhado em luz linear e nítido em qualquer escala ou rotação.
+- **Ferramentas Texto, Forma e Caneta** no monitor de Programa: clique para digitar, edite com cursor e seleção, arraste retângulos, elipses e demarcadores. Os clipes gráficos têm camadas de texto e forma com preenchimento, traçados, fundo e sombra, todos animáveis por quadros-chave e editados no painel Propriedades.
+- **Legendas:** faixas de legenda nos formatos Subtitle, CEA-608, CEA-708 e Teletext; importação e exportação de SRT, WebVTT e SCC com tempo exato ao quadro; edite legendas no painel Texto e grave-as na exportação.
 <br>
 
-## Formats and codecs
+## Formatos e codecs
 
-No FFmpeg inside. The video codecs, AAC, Opus and the containers are our own Rust code, implemented from the public ITU-T, ISO and IETF specifications and tested frame by frame against ffmpeg as an external oracle.
+Sem FFmpeg por dentro. Os codecs de vídeo, AAC, Opus e os contêineres são código Rust nosso, implementados a partir das especificações públicas da ITU-T, ISO e IETF e testados quadro a quadro contra o ffmpeg como oráculo externo.
 
-| | Decode | Encode | Notes |
+| | Decodifica | Codifica | Observações |
 |---|:---:|:---:|---|
-| **H.264 / AVC** | ✓ | ✓ | Decoder bit-exact on 37+ streams, 500–600 fps at 1080p. Encoder: High, Main and Baseline profiles, CABAC, B-frames, CRF/CBR/VBR/2-pass |
-| **HEVC / H.265** | ✓ | | Main and Main 10, bit-exact on 41 streams (tiles, WPP, PCM, long-term references), about 225 fps at 1080p |
-| **Apple ProRes** | ✓ | ✓ | Decodes 422 Proxy to 4444 XQ; export writes 422 HQ |
+| **H.264 / AVC** | ✓ | ✓ | Decodificador idêntico bit a bit em mais de 37 streams, 500–600 fps em 1080p. Codificador: perfis High, Main e Baseline, CABAC, B-frames, CRF/CBR/VBR/2 passadas |
+| **HEVC / H.265** | ✓ | | Main e Main 10, idêntico bit a bit em 41 streams (tiles, WPP, PCM, referências de longo prazo), cerca de 225 fps em 1080p |
+| **Apple ProRes** | ✓ | ✓ | Decodifica de 422 Proxy a 4444 XQ; exporta 422 HQ |
 | **AAC-LC** | ✓ | ✓ | |
-| **VP8** | ✓ | | Every coding tool, bitstream versions 0–3, hidden altref frames, alpha layer of transparent WebM; bit-exact with libvpx on its published VP8 test vectors; in WebM/Matroska and MP4 |
-| **VP9** | ✓ | | Profiles 0–3, 8/10/12-bit, 4:2:0 to 4:4:4, tiles and superframes; bit-exact on 50+ streams; in WebM/Matroska and MP4 |
-| **Opus** | ✓ | | SILK, CELT, hybrid and multistream surround; range-exact on every RFC 8251 conformance vector; in WebM/Matroska and MP4 |
-| **AV1** | ✓ | | Main profile, 8/10-bit 4:2:0 and monochrome, every coding tool incl. film grain, superres and spatial layers; bit-exact with libdav1d on the libaom vectors tested; in MP4 and WebM/Matroska |
-| **Avid DNxHD / DNxHR** | ✓ | ✓ | All SMPTE ST 2019-1 CIDs (LB to 444, 8/10/12-bit); export writes DNxHR in MOV |
+| **VP8** | ✓ | | Todas as ferramentas de codificação, versões de bitstream 0–3, quadros altref ocultos, camada alfa de WebM transparente; idêntico bit a bit ao libvpx nos vetores de teste VP8 publicados; em WebM/Matroska e MP4 |
+| **VP9** | ✓ | | Perfis 0–3, 8/10/12 bits, 4:2:0 a 4:4:4, tiles e superframes; idêntico bit a bit em mais de 50 streams; em WebM/Matroska e MP4 |
+| **Opus** | ✓ | | SILK, CELT, híbrido e surround multistream; exato em todos os vetores de conformidade da RFC 8251; em WebM/Matroska e MP4 |
+| **AV1** | ✓ | | Perfil Main, 4:2:0 de 8/10 bits e monocromático, todas as ferramentas de codificação, incluindo film grain, superres e camadas espaciais; idêntico bit a bit ao libdav1d nos vetores libaom testados; em MP4 e WebM/Matroska |
+| **Avid DNxHD / DNxHR** | ✓ | ✓ | Todos os CIDs SMPTE ST 2019-1 (LB a 444, 8/10/12 bits); exporta DNxHR em MOV |
 | **MJPEG, PCM** | ✓ | ✓ | |
-| **MP3, FLAC, ALAC, Vorbis** | ✓ | | Via the [symphonia](https://github.com/pdeljanov/Symphonia) crate (MPL-2.0) for now, to be replaced by our own |
-| **MP4 / MOV** | ✓ | ✓ | Fragmented MP4, edit lists, timecode tracks |
-| **Matroska / WebM** | ✓ | | Lacing, Cues, header stripping, HDR colour metadata |
-| **AVI** | ✓ | | AVI 1.0 and OpenDML (files past 1 GB); Motion JPEG, H.264, HEVC and uncompressed RGB / YUV with PCM, MP3, MP2 or AC-3. DivX / Xvid and DV not yet |
-| **Stills** | ✓ | ✓ | Import PNG, JPEG, GIF, WebP, TIFF and BMP (animated GIF and APNG as clips, with transparency); export PNG sequences and animated GIF |
+| **MP3, FLAC, ALAC, Vorbis** | ✓ | | Pelo crate [symphonia](https://github.com/pdeljanov/Symphonia) (MPL-2.0) por enquanto, a ser substituído por um nosso |
+| **MP4 / MOV** | ✓ | ✓ | MP4 fragmentado, listas de edição, faixas de timecode |
+| **Matroska / WebM** | ✓ | | Lacing, Cues, remoção de cabeçalho, metadados de cor HDR |
+| **AVI** | ✓ | | AVI 1.0 e OpenDML (arquivos acima de 1 GB); Motion JPEG, H.264, HEVC e RGB / YUV sem compressão com PCM, MP3, MP2 ou AC-3. DivX / Xvid e DV ainda não |
+| **Imagens estáticas** | ✓ | ✓ | Importa PNG, JPEG, GIF, WebP, TIFF e BMP (GIF animado e APNG como clipes, com transparência); exporta sequências PNG e GIF animado |
 
-Also imported: MPEG-2 / MPEG-1 video, AC-3, MP2, MXF (OP1a / OP-Atom), MPEG transport and program streams (AVCHD, broadcast, DVD), Ogg and image sequences. Not yet: AV1 export, camera RAW, E-AC-3. Hardware decoding works on macOS (VideoToolbox), Windows (Media Foundation) and, for H.264 and HEVC, Linux (VA-API); H.264 export can use NVIDIA's encoder on Windows and Linux (opt-in), and H.265 (HEVC Main, 8-bit) export works through it (NVENC on Windows, VideoToolbox on macOS) ([#30](https://github.com/storytold/filmcraft/issues/30)).
+Também importa: vídeo MPEG-2 / MPEG-1, AC-3, MP2, MXF (OP1a / OP-Atom), transport e program streams MPEG (AVCHD, broadcast, DVD), Ogg e sequências de imagens. Ainda não: exportação AV1, RAW de câmera, E-AC-3. A decodificação por hardware funciona no macOS (VideoToolbox), no Windows (Media Foundation) e, para H.264 e HEVC, no Linux (VA-API); a exportação H.264 pode usar o codificador da NVIDIA no Windows e no Linux (opcional), e a exportação H.265 (HEVC Main, 8 bits) funciona por ele (NVENC no Windows, VideoToolbox no macOS) ([#30](https://github.com/storytold/filmcraft/issues/30)).
 
 <br>
 
-## Export
+## Exportação
 
 <p align="center">
-  <img src="docs/images/filmcraft-export.png" alt="Export mode: destinations for Media File, YouTube, Vimeo, TikTok, Instagram and FTP on the left, a Night of the Living Dead frame in the preview, and H.264 settings on the right (1440x1080 at 23.976 fps, 48000 Hz stereo, entire sequence)" width="100%">
+  <img src="docs/images/filmcraft-export.png" alt="Modo Exportar: destinos Arquivo de Mídia, YouTube, Vimeo, TikTok, Instagram e FTP à esquerda, um quadro de A Noite dos Mortos-Vivos na prévia e configurações H.264 à direita (1440x1080 a 23,976 fps, 48000 Hz estéreo, sequência inteira)" width="100%">
 </p>
 
-<p align="center"><sub>Export mode, set to write the trailer as H.264 MP4.</sub></p>
+<p align="center"><sub>Modo Exportar, configurado para gravar o trailer em MP4 H.264.</sub></p>
 
-- **H.264 MP4 with AAC, using our own encoders.** A 6-second 960×540 render takes 1.3 seconds and decodes in ffmpeg without a single warning, with strict error detection on.
-- **Also:** Apple ProRes 422 HQ and Motion JPEG in QuickTime, MXF OP1a and Avid-style OP-Atom (DNxHR, ProRes or H.264 with PCM and start timecode), PNG sequences, animated GIF and WAV.
-- **Background jobs** with progress and cancel, so you keep editing while it renders.
-- **Render previews:** the render bar marks segments green, yellow or red; rendered previews are cached by content, so an edit only invalidates what it touches and undo brings the green back.
-
-<br>
-
-## Interchange
-
-Move timelines between FilmCraft and every other editor:
-
-- **Final Cut Pro 7 XML (xmeml):** the format Premiere and DaVinci Resolve exchange. It carries nested sequences, transitions, generators, Motion, Opacity, Time Remap and audio levels, with keyframes.
-- **FCPXML 1.9–1.11:** the spine, connected clips as lanes, transitions, retiming and compound clips.
-- **OpenTimelineIO:** the open interchange format of the film industry, round-tripping every FilmCraft detail through `metadata.filmcraft`.
-- **CMX 3600 EDL:** the oldest format still in use, with drop-frame timecode, dissolves, wipes, speed changes (`M2`) and one EDL per track.
-- **AAF (Edit Protocol):** for Avid Media Composer and Pro Tools. Video and audio tracks, dissolves and dips, clip volume with keyframes, markers and source timecode; audio embedded or as separate WAV / AIFF files, trimmed with handles, with clip effects rendered in and broken out to mono, plus an optional video mixdown. Import reads AAF back, extracting embedded audio.
-- **OMF 2.0:** the audio-post handoff: the audio tracks with crossfades and gain, sample-accurate, with the audio encapsulated or alongside.
-
-Import merges the document's bins, media and sequences into your project as one undoable step, and links each media file it finds on disk.
+- **MP4 H.264 com AAC, usando nossos próprios codificadores.** Uma renderização de 6 segundos em 960×540 leva 1,3 segundo e decodifica no ffmpeg sem nenhum aviso, com detecção estrita de erros ligada.
+- **Também:** Apple ProRes 422 HQ e Motion JPEG em QuickTime, MXF OP1a e OP-Atom no estilo Avid (DNxHR, ProRes ou H.264 com PCM e timecode inicial), sequências PNG, GIF animado e WAV.
+- **Tarefas em segundo plano** com progresso e cancelamento, para você continuar editando enquanto renderiza.
+- **Prévias renderizadas:** a barra de renderização marca trechos em verde, amarelo ou vermelho; as prévias ficam em cache pelo conteúdo, então uma edição só invalida o que ela toca, e desfazer traz o verde de volta.
 
 <br>
 
-## Built for agents
+## Intercâmbio
 
-Every menu item, button, slider and drag in FilmCraft is a **command** with an id, typed parameters and an enabled state. There are more than 650 engine commands (`filmcraft-cli commands` lists them), with the rest of Premiere's catalogue on the way. The UI, the CLI, a JSON control channel and an **MCP server** all dispatch the same commands, so Claude or any agent can cut, trim, grade, mix and export exactly the way a person does. The UI can also be driven at the level of mouse and keyboard: every widget has an automation id, and agents can click, drag, type and take screenshots.
+Leve linhas do tempo entre o FilmCraft e qualquer outro editor:
+
+- **Final Cut Pro 7 XML (xmeml):** o formato que o Premiere e o DaVinci Resolve trocam entre si. Leva sequências aninhadas, transições, geradores, Movimento, Opacidade, Remapeamento de Tempo e níveis de áudio, com quadros-chave.
+- **FCPXML 1.9–1.11:** a espinha, clipes conectados como pistas, transições, mudanças de velocidade e clipes compostos.
+- **OpenTimelineIO:** o formato aberto de intercâmbio da indústria do cinema, levando e trazendo todos os detalhes do FilmCraft por `metadata.filmcraft`.
+- **CMX 3600 EDL:** o formato mais antigo ainda em uso, com timecode drop-frame, dissolvências, cortinas, mudanças de velocidade (`M2`) e um EDL por faixa.
+- **AAF (Edit Protocol):** para Avid Media Composer e Pro Tools. Faixas de vídeo e áudio, dissolvências e fades, volume de clipe com quadros-chave, marcadores e timecode de origem; áudio incorporado ou em arquivos WAV / AIFF separados, aparados com sobras, com efeitos de clipe renderizados e separados em mono, além de uma mixagem de vídeo opcional. A importação lê AAF de volta, extraindo o áudio incorporado.
+- **OMF 2.0:** a entrega para pós-produção de áudio: as faixas de áudio com crossfades e ganho, com precisão de amostra, com o áudio encapsulado ou ao lado.
+
+A importação junta os compartimentos, mídias e sequências do documento ao seu projeto em uma única etapa que pode ser desfeita, e vincula cada arquivo de mídia que encontra no disco.
+
+<br>
+
+## Feito para agentes
+
+Todo item de menu, botão, controle deslizante e arraste no FilmCraft é um **comando** com id, parâmetros tipados e estado de habilitado. São mais de 650 comandos do motor (`filmcraft-cli commands` lista todos), com o resto do catálogo do Premiere a caminho. A interface, a CLI, um canal de controle JSON e um **servidor MCP** disparam os mesmos comandos, então o Claude ou qualquer agente pode cortar, aparar, corrigir cor, mixar e exportar exatamente como uma pessoa faz. A interface também pode ser controlada no nível de mouse e teclado: todo widget tem um id de automação, e os agentes podem clicar, arrastar, digitar e tirar capturas de tela.
 
 ```jsonc
-// over the control channel (JSON lines on TCP) or as MCP tool calls
+// pelo canal de controle (linhas JSON via TCP) ou como chamadas de ferramenta MCP
 {"method": "engine.execute", "params": {"command": "timeline.place",
   "params": {"item": 1, "track": "V1", "seconds": 0, "sourceIn": 284298240000000, "duration": 1270080000000}}}
 {"method": "engine.execute", "params": {"command": "effects.setParam",
@@ -234,153 +223,153 @@ Every menu item, button, slider and drag in FilmCraft is a **command** with an i
 {"method": "ui.screenshot", "params": {"path": "frame.png"}}
 ```
 
-The trailer and the grades in these screenshots were built exactly this way, by an agent driving the running app.
+O trailer e as correções de cor destas capturas foram feitos exatamente assim, por um agente controlando o app em execução.
 
 <br>
 
-## Everywhere
+## Em todo lugar
 
-- **Native** on macOS, Windows and Linux, with a native macOS menu bar.
-- **The web:** the same engine and UI run in the browser via WebAssembly (`apps/filmcraft-web`, see [docs/web.md](docs/web.md)); every release ships it as `filmcraft-web-<version>.zip`.
-- **Swappable UI.** The interface is one crate (`ui-egui`) over the engine, so a different front end can replace it without touching editing logic.
+- **Nativo** no macOS, Windows e Linux, com barra de menus nativa no macOS.
+- **Na web:** o mesmo motor e a mesma interface rodam no navegador via WebAssembly (`apps/filmcraft-web`, veja [docs/web.md](docs/web.md)); toda release inclui como `filmcraft-web-<version>.zip`.
+- **Interface substituível.** A interface é um crate (`ui-egui`) sobre o motor, então outro front-end pode substituí-la sem mexer na lógica de edição.
 
 <br>
 
-## Get started
+## Primeiros passos
 
 ```sh
-cargo run --release -p filmcraft                           # the desktop app, with a demo project
-cargo run --release -p filmcraft -- --control 9876         # plus the JSON-lines control server
-cargo run --release -p filmcraft-cli -- commands           # list every engine command
-cargo run --release -p filmcraft-cli -- mcp                # MCP server (headless)
+cargo run --release -p filmcraft                           # o app desktop, com um projeto de demonstração
+cargo run --release -p filmcraft -- --control 9876         # mais o servidor de controle em linhas JSON
+cargo run --release -p filmcraft-cli -- commands           # lista todos os comandos do motor
+cargo run --release -p filmcraft-cli -- mcp                # servidor MCP (sem interface)
 ```
 
-Japanese text in the interface and in titles comes from [craft-fonts](https://github.com/storytold/craft-fonts), an optional build input (release builds always include it; without it FilmCraft uses its own and the system's fonts):
+O texto em japonês na interface e nos títulos vem do [craft-fonts](https://github.com/storytold/craft-fonts), uma entrada opcional de build (as builds de release sempre incluem; sem ele, o FilmCraft usa as próprias fontes e as do sistema):
 
 ```sh
 git clone https://github.com/storytold/craft-fonts ../craft-fonts
 CRAFT_FONTS_DIR="$PWD/../craft-fonts" cargo run --release -p filmcraft
 ```
 
-The control protocol is documented in [docs/control-protocol.md](docs/control-protocol.md). Stuck, or want to show what you made? Ask in [Discord](https://discord.gg/artcraft).
+O protocolo de controle está documentado em [docs/control-protocol.md](docs/control-protocol.md). Travou, ou quer mostrar o que fez? Pergunte no [Discord](https://discord.gg/artcraft).
 
-## Documentation
+## Documentação
 
 | | |
 |---|---|
-| [CONTRIBUTING.md](CONTRIBUTING.md) · [docs/contributing.md](docs/contributing.md) | Setup, quality gates, commit conventions, how to add commands, effects, codecs, panels and assets |
-| [AGENTS.md](AGENTS.md) | The rules every contributor must follow: assets, clean room, licences |
-| [docs/architecture.md](docs/architecture.md) | Layers, data model, time base, command system, render and export pipeline |
-| [docs/testing.md](docs/testing.md) | Unit, property and ffmpeg-oracle tests, accuracy criteria, benchmarks |
-| [docs/agents.md](docs/agents.md) | Driving FilmCraft over MCP and the control channel; how agents develop it |
-| [docs/control-protocol.md](docs/control-protocol.md) | Control-channel and MCP reference |
-| [docs/project-files.md](docs/project-files.md) | `.fcproj` format, schema migrations, auto-save and crash recovery |
-| [docs/graphics.md](docs/graphics.md) · [docs/captions.md](docs/captions.md) | Text engine, graphic clips and tools; caption tracks and formats |
-| [ROADMAP.md](ROADMAP.md) | Stage, parity numbers, languages, what's next and the progress log |
-| [docs/target-app-parity.md](docs/target-app-parity.md) · [docs/gaps.md](docs/gaps.md) · [docs/roadmap.md](docs/roadmap.md) | Parity assessment against Premiere Pro, the ranked list of shortfalls, milestones and current focus |
-| [docs/codec-parity.md](docs/codec-parity.md) · [docs/file-format-parity.md](docs/file-format-parity.md) · [docs/hardware-parity.md](docs/hardware-parity.md) · [docs/ui-parity.md](docs/ui-parity.md) · [docs/localization-parity.md](docs/localization-parity.md) | Parity checklists by dimension |
+| [CONTRIBUTING.md](CONTRIBUTING.md) · [docs/contributing.md](docs/contributing.md) | Configuração, critérios de qualidade, convenções de commit, como adicionar comandos, efeitos, codecs, painéis e recursos |
+| [AGENTS.md](AGENTS.md) | As regras que todo colaborador deve seguir: recursos, clean room, licenças |
+| [docs/architecture.md](docs/architecture.md) | Camadas, modelo de dados, base de tempo, sistema de comandos, pipeline de renderização e exportação |
+| [docs/testing.md](docs/testing.md) | Testes unitários, de propriedade e com oráculo ffmpeg, critérios de precisão, benchmarks |
+| [docs/agents.md](docs/agents.md) | Como controlar o FilmCraft via MCP e canal de controle; como os agentes o desenvolvem |
+| [docs/control-protocol.md](docs/control-protocol.md) | Referência do canal de controle e do MCP |
+| [docs/project-files.md](docs/project-files.md) | Formato `.fcproj`, migrações de schema, salvamento automático e recuperação de falhas |
+| [docs/graphics.md](docs/graphics.md) · [docs/captions.md](docs/captions.md) | Motor de texto, clipes gráficos e ferramentas; faixas e formatos de legenda |
+| [ROADMAP.md](ROADMAP.md) | Fase, números de paridade, idiomas, próximos passos e registro de progresso |
+| [docs/target-app-parity.md](docs/target-app-parity.md) · [docs/gaps.md](docs/gaps.md) · [docs/roadmap.md](docs/roadmap.md) | Avaliação de paridade com o Premiere Pro, lista priorizada de lacunas, marcos e foco atual |
+| [docs/codec-parity.md](docs/codec-parity.md) · [docs/file-format-parity.md](docs/file-format-parity.md) · [docs/hardware-parity.md](docs/hardware-parity.md) · [docs/ui-parity.md](docs/ui-parity.md) · [docs/localization-parity.md](docs/localization-parity.md) | Listas de paridade por dimensão |
 
 ## Status
 
-FilmCraft is young and moving fast. Editing, trimming, multicam, colour, keyframes, effects, titles, captions, mixing, codecs and export work today.
+O FilmCraft é novo e está evoluindo rápido. Edição, ajuste, multicâmera, cor, quadros-chave, efeitos, títulos, legendas, mixagem, codecs e exportação já funcionam.
 
-FilmCraft is in **alpha**. We track two numbers ([docs/target-app-parity.md](docs/target-app-parity.md), re-measured 2026-10-10 against Premiere Pro 26.5.2):
+O FilmCraft está em **alpha**. Acompanhamos dois números ([docs/target-app-parity.md](docs/target-app-parity.md), medidos de novo em 10/10/2026 contra o Premiere Pro 26.5.2):
 
-- **Feature breadth: ~86%.** Premiere Pro's menu items, effects, transitions, panels and formats that exist in FilmCraft (menus 92% and effects 100% measured).
-- **Ready for real work: ~56%.** Our honest estimate of how close FilmCraft is to replacing Premiere on real projects.
+- **Abrangência de recursos: ~86%.** Itens de menu, efeitos, transições, painéis e formatos do Premiere Pro que existem no FilmCraft (menus 92% e efeitos 100% medidos).
+- **Pronto para trabalho real: ~56%.** Nossa estimativa honesta de quão perto o FilmCraft está de substituir o Premiere em projetos reais.
 
-The biggest gaps today:
+As maiores lacunas hoje:
 
-- **Speed on big footage.** Hardware decoding works on macOS and Windows, and for H.264 and HEVC on Linux (VA-API, or NVDEC with NVIDIA's driver; VP9 and AV1 decode in software there). Blend modes and the most common effects run on the GPU, but Lumetri, keys and export rendering still run on the CPU; H.264 encoding can use the hardware encoder on macOS and on Windows and Linux with an NVIDIA GPU (opt-in, Export ▸ Hardware encoding), and H.265 export is hardware-only on both (HDR sequences export Main 10 PQ / HLG with NVENC; VideoToolbox writes 8-bit SDR) ([#30](https://github.com/storytold/filmcraft/issues/30)).
-- **Premiere projects.** `.prproj` files can't be opened yet; bring sequences over as FCP7 XML, AAF or OTIO.
-- **No plugins.** No VST3 / Audio Units or OpenFX hosting.
-- **Delivery codecs.** H.264 is our only software delivery-codec export; H.265 exports only through a hardware encoder (NVIDIA on Windows: Main 8-bit SDR and Main 10 HDR PQ / HLG; VideoToolbox on macOS: 8-bit Main, SDR); no AV1 export yet.
-- **Real-world media and platforms.** Our decoders are bit-exact on conformance streams, but camera and phone files in the wild are less tested. Windows and Linux get far less testing than macOS.
-- **AI features.** Few so far; speech to text is optional and off by default.
+- **Velocidade com material pesado.** A decodificação por hardware funciona no macOS e no Windows, e para H.264 e HEVC no Linux (VA-API, ou NVDEC com o driver da NVIDIA; VP9 e AV1 decodificam em software lá). Os modos de mesclagem e os efeitos mais comuns rodam na GPU, mas Lumetri, chaves e a renderização de exportação ainda rodam na CPU; a codificação H.264 pode usar o codificador de hardware no macOS e, no Windows e no Linux, com GPU NVIDIA (opcional, Exportar ▸ Codificação por hardware), e a exportação H.265 é só por hardware em ambos (sequências HDR exportam Main 10 PQ / HLG com NVENC; o VideoToolbox grava SDR de 8 bits) ([#30](https://github.com/storytold/filmcraft/issues/30)).
+- **Projetos do Premiere.** Arquivos `.prproj` ainda não abrem; traga as sequências como FCP7 XML, AAF ou OTIO.
+- **Sem plug-ins.** Sem suporte a VST3 / Audio Units ou OpenFX.
+- **Codecs de entrega.** H.264 é nossa única exportação de codec de entrega em software; H.265 só exporta por codificador de hardware (NVIDIA no Windows: Main 8 bits SDR e Main 10 HDR PQ / HLG; VideoToolbox no macOS: Main 8 bits, SDR); ainda sem exportação AV1.
+- **Mídia e plataformas do mundo real.** Nossos decodificadores são idênticos bit a bit em streams de conformidade, mas arquivos de câmeras e celulares do mundo real foram menos testados. Windows e Linux recebem bem menos testes que o macOS.
+- **Recursos de IA.** Poucos até agora; a transcrição de fala é opcional e vem desligada.
 
-Bug reports with real footage are the most useful thing you can send us: [open an issue](https://github.com/storytold/filmcraft/issues) or tell us in [Discord](https://discord.gg/artcraft).
+Relatos de bugs com material real são a coisa mais útil que você pode nos enviar: [abra uma issue](https://github.com/storytold/filmcraft/issues) ou conte no [Discord](https://discord.gg/artcraft).
 
-## Architecture
+## Arquitetura
 
-A layered Cargo workspace:
+Um workspace Cargo em camadas:
 
-| Layer | Crates |
+| Camada | Crates |
 |---|---|
-| Codecs and containers | `h264`, `h264enc`, `hevc`, `vp9`, `prores`, `aac`, `opus`, `isobmff`, `matroska`, `avi`, `bitstream` |
-| Foundations | `time`, `geom`, `color`, `frame`, `media`, `text`, `project`, `audio-dsp` |
-| Editing and interchange | `edit`, `codecs`, `captions`, `format` (project files), `interchange` |
-| Rendering and output | `render`, `gpu`, `export` |
-| Engine | `engine`: command registry, session, undo, jobs |
-| Front ends | `ui-egui`, `automation` (MCP), `apps/filmcraft`, `apps/filmcraft-cli` |
-| Test support | `testkit` (ffmpeg oracles, fixtures), `golden` (golden-image tests) |
+| Codecs e contêineres | `h264`, `h264enc`, `hevc`, `vp9`, `prores`, `aac`, `opus`, `isobmff`, `matroska`, `avi`, `bitstream` |
+| Fundações | `time`, `geom`, `color`, `frame`, `media`, `text`, `project`, `audio-dsp` |
+| Edição e intercâmbio | `edit`, `codecs`, `captions`, `format` (arquivos de projeto), `interchange` |
+| Renderização e saída | `render`, `gpu`, `export` |
+| Motor | `engine`: registro de comandos, sessão, desfazer, tarefas |
+| Front-ends | `ui-egui`, `automation` (MCP), `apps/filmcraft`, `apps/filmcraft-cli` |
+| Suporte a testes | `testkit` (oráculos ffmpeg, fixtures), `golden` (testes de imagem de referência) |
 
-Nothing below the front ends depends on a UI toolkit or OS API. `cargo xtask ci` checks formatting, lints, tests, the layering rules, asset attribution and the wasm build.
+Nada abaixo dos front-ends depende de toolkit de interface ou API do sistema operacional. `cargo xtask ci` verifica formatação, lints, testes, as regras de camadas, a atribuição de recursos e a build wasm.
 
 ## Downloads
 
-**New to FilmCraft?** Download it from the [FilmCraft page on getartcraft.com](https://getartcraft.com/apps/filmcraft). That's the easiest way to install it.
+**Novo no FilmCraft?** Baixe pela [página do FilmCraft no getartcraft.com](https://getartcraft.com/apps/filmcraft). É o jeito mais fácil de instalar.
 
-**Want a specific build or format?** On GitHub, the [latest release](https://github.com/storytold/filmcraft/releases/latest) has every build listed below, and [all releases](https://github.com/storytold/filmcraft/releases) has earlier versions and their notes. `<ver>` in the file names is the version number, and `SHA256SUMS.txt` lists a checksum for every file.
+**Quer uma build ou formato específico?** No GitHub, a [release mais recente](https://github.com/storytold/filmcraft/releases/latest) tem todas as builds listadas abaixo, e [todas as releases](https://github.com/storytold/filmcraft/releases) tem as versões anteriores e suas notas. `<ver>` nos nomes dos arquivos é o número da versão, e `SHA256SUMS.txt` lista um checksum para cada arquivo.
 
 ### Windows
 
-| Build | Installer | Portable |
+| Build | Instalador | Portátil |
 |---|---|---|
-| x64 (64-bit Intel/AMD) | `filmcraft-<ver>-windows-x64.msi` | `filmcraft-<ver>-windows-x64-portable.zip` |
-| arm64 (Snapdragon and other ARM PCs) | `filmcraft-<ver>-windows-arm64.msi` | `filmcraft-<ver>-windows-arm64-portable.zip` |
-| x86 (32-bit) | `filmcraft-<ver>-windows-x86.msi` | `filmcraft-<ver>-windows-x86-portable.zip` |
+| x64 (Intel/AMD 64 bits) | `filmcraft-<ver>-windows-x64.msi` | `filmcraft-<ver>-windows-x64-portable.zip` |
+| arm64 (Snapdragon e outros PCs ARM) | `filmcraft-<ver>-windows-arm64.msi` | `filmcraft-<ver>-windows-arm64-portable.zip` |
+| x86 (32 bits) | `filmcraft-<ver>-windows-x86.msi` | `filmcraft-<ver>-windows-x86-portable.zip` |
 
-Installers and executables are code-signed.
+Instaladores e executáveis têm assinatura de código.
 
-**If the app doesn't open on Windows:** the desktop app initializes only Vulkan and DirectX 12 by
-default, not OpenGL. Letting wgpu also create an OpenGL instance can crash some graphics drivers (AMD's
-`atio6axx.dll`) before the window appears, so the app would flash in Task Manager and quit.
-`WGPU_BACKEND` overrides the default for troubleshooting (for example `dx12` or `vulkan`). In
-PowerShell, from the folder containing the executable:
+**Se o app não abrir no Windows:** por padrão, o app desktop inicializa só Vulkan e DirectX 12,
+não OpenGL. Deixar o wgpu criar também uma instância OpenGL pode travar alguns drivers de vídeo (o
+`atio6axx.dll` da AMD) antes de a janela aparecer, e o app piscaria no Gerenciador de Tarefas e fecharia.
+`WGPU_BACKEND` substitui o padrão para diagnóstico (por exemplo `dx12` ou `vulkan`). No
+PowerShell, a partir da pasta do executável:
 
 ```powershell
 $env:WGPU_BACKEND = "vulkan"
 & .\filmcraft.exe
-Remove-Item Env:WGPU_BACKEND                     # restore the default for later launches
+Remove-Item Env:WGPU_BACKEND                     # restaura o padrão para as próximas execuções
 ```
 
-An explicit `gl` override can bring the driver crash back on affected systems. The macOS, Linux
-and web backend defaults are unchanged.
+Forçar `gl` explicitamente pode trazer de volta a falha do driver nos sistemas afetados. Os padrões
+de backend do macOS, Linux e web não mudaram.
 
-A PC whose GPUs were installed from different driver packages of one vendor (a laptop with an
-integrated and a discrete AMD GPU, for example) can list one GPU twice, once through each installed
-version of the Vulkan driver, and a window drawn through the stale one crashes inside the driver
-(`amdvlk64.dll`, exit code `0xc0000005`). FilmCraft draws with the newer one and says so in
-`%APPDATA%\FilmCraft\Logs\filmcraft.log`; installing one driver package for every GPU removes the
-duplicate. With one driver per GPU the adapter is the one wgpu picks, as before.
+Um PC cujas GPUs foram instaladas a partir de pacotes de driver diferentes do mesmo fabricante (um notebook com
+GPU AMD integrada e dedicada, por exemplo) pode listar uma GPU duas vezes, uma por cada versão instalada
+do driver Vulkan, e uma janela desenhada pela versão antiga trava dentro do driver
+(`amdvlk64.dll`, código de saída `0xc0000005`). O FilmCraft desenha com a mais nova e registra isso em
+`%APPDATA%\FilmCraft\Logs\filmcraft.log`; instalar um único pacote de driver para todas as GPUs remove a
+duplicata. Com um driver por GPU, o adaptador é o que o wgpu escolhe, como antes.
 
 ### macOS
 
-| Build | File | Notes |
+| Build | Arquivo | Observações |
 |---|---|---|
-| App, universal (Apple silicon + Intel) | `filmcraft-<ver>-macos-universal.dmg` | Signed and notarized |
-| Command-line tool, universal | `filmcraft-cli-<ver>-macos-universal.zip` | Signed and notarized |
+| App, universal (Apple silicon + Intel) | `filmcraft-<ver>-macos-universal.dmg` | Assinado e notarizado |
+| Ferramenta de linha de comando, universal | `filmcraft-cli-<ver>-macos-universal.zip` | Assinada e notarizada |
 
 ### Linux
 
-| Format | x86_64 | aarch64 (ARM64) | Notes |
+| Formato | x86_64 | aarch64 (ARM64) | Observações |
 |---|---|---|---|
-| AppImage | `filmcraft-<ver>-linux-x86_64.AppImage` | `filmcraft-<ver>-linux-aarch64.AppImage` | Runs anywhere; updates itself with [AppImageUpdate](https://github.com/AppImageCommunity/AppImageUpdate) (`.zsync` files) |
-| Flatpak | `filmcraft-<ver>-linux-x86_64.flatpak` | `filmcraft-<ver>-linux-aarch64.flatpak` | Sandboxed; `flatpak install --user <file>` |
+| AppImage | `filmcraft-<ver>-linux-x86_64.AppImage` | `filmcraft-<ver>-linux-aarch64.AppImage` | Roda em qualquer lugar; atualiza-se com o [AppImageUpdate](https://github.com/AppImageCommunity/AppImageUpdate) (arquivos `.zsync`) |
+| Flatpak | `filmcraft-<ver>-linux-x86_64.flatpak` | `filmcraft-<ver>-linux-aarch64.flatpak` | Em sandbox; `flatpak install --user <arquivo>` |
 | Debian/Ubuntu | `filmcraft-<ver>-linux-x86_64.deb` | `filmcraft-<ver>-linux-aarch64.deb` | |
 | Fedora/RHEL/openSUSE | `filmcraft-<ver>-linux-x86_64.rpm` | `filmcraft-<ver>-linux-aarch64.rpm` | |
-| Tarball | `filmcraft-<ver>-linux-x86_64.tar.gz` | `filmcraft-<ver>-linux-aarch64.tar.gz` | Unpack and run `./install.sh` |
+| Tarball | `filmcraft-<ver>-linux-x86_64.tar.gz` | `filmcraft-<ver>-linux-aarch64.tar.gz` | Descompacte e rode `./install.sh` |
 
-RISC-V (riscv64): `filmcraft-<ver>-linux-riscv64.tar.gz` (tarball only; needs glibc 2.39+, e.g. Ubuntu 24.04
-or Debian 13).
+RISC-V (riscv64): `filmcraft-<ver>-linux-riscv64.tar.gz` (só tarball; precisa de glibc 2.39+, por exemplo Ubuntu 24.04
+ou Debian 13).
 
-The tarball installer places FilmCraft, its command-line tool and desktop integration in
-`~/.local`, without administrator permissions. For all users, run
-`sudo ./install.sh --prefix /usr/local` instead. Running the installer again updates the installation.
+O instalador do tarball coloca o FilmCraft, a ferramenta de linha de comando e a integração com o desktop em
+`~/.local`, sem permissão de administrador. Para todos os usuários, rode
+`sudo ./install.sh --prefix /usr/local`. Rodar o instalador de novo atualiza a instalação.
 
-**Gentoo (community-maintained):** the [::snakebyte overlay](https://github.com/switch87/snakebyte-overlay)
-packages the Linux release as `media-video/filmcraft-bin`. It is maintained by the community, not by the
-FilmCraft team, so report packaging problems to the overlay:
+**Gentoo (mantido pela comunidade):** o [overlay ::snakebyte](https://github.com/switch87/snakebyte-overlay)
+empacota a release Linux como `media-video/filmcraft-bin`. Ele é mantido pela comunidade, não pela
+equipe do FilmCraft, então relate problemas de empacotamento ao overlay:
 
 ```sh
 eselect repository add snakebyte git https://github.com/switch87/snakebyte-overlay.git
@@ -391,86 +380,85 @@ emerge --ask media-video/filmcraft-bin
 
 ### FreeBSD
 
-| Build | File |
+| Build | Arquivo |
 |---|---|
 | x86_64 | `filmcraft-<ver>-freebsd-x86_64.tar.gz` |
 
 ### Web (WebAssembly)
 
-| Build | File | Notes |
+| Build | Arquivo | Observações |
 |---|---|---|
-| Static site | `filmcraft-web-<ver>.zip` | Runs in a modern browser; host it on any static server |
+| Site estático | `filmcraft-web-<ver>.zip` | Roda em um navegador moderno; hospede em qualquer servidor estático |
 
-## The Crafting Apps
+## Os Crafting Apps
 
-FilmCraft is one of the **Crafting Apps**: free, open-source creative tools from the
-[ArtCraft](https://getartcraft.com/) team, each written from scratch in Rust and each able to
-stand on its own.
+O FilmCraft é um dos **Crafting Apps**: ferramentas criativas gratuitas e de código aberto da equipe
+[ArtCraft](https://getartcraft.com/), cada uma escrita do zero em Rust e cada uma capaz de
+funcionar sozinha.
 
-| | App | What it's for | Code | Learn more |
+| | App | Para que serve | Código | Saiba mais |
 |:-:|---|---|---|---|
-| <img src="https://raw.githubusercontent.com/storytold/photocraft/main/assets/app-icon/hicolor/64x64/apps/ai.storyteller.photocraft.png" alt="" width="32" height="32"> | **PhotoCraft** | Image editing: layers, masks, type and real PSD files | [GitHub](https://github.com/storytold/photocraft) | [Website](https://getartcraft.com/apps/photocraft) |
-| <img src="https://raw.githubusercontent.com/storytold/vectorcraft/main/assets/app-icon/hicolor/64x64/apps/ai.storyteller.vectorcraft.png" alt="" width="32" height="32"> | **VectorCraft** | Vector illustration | [GitHub](https://github.com/storytold/vectorcraft) | [Website](https://getartcraft.com/apps/vectorcraft) |
-| <img src="https://raw.githubusercontent.com/storytold/filmcraft/main/assets/app-icon/hicolor/64x64/apps/ai.storyteller.filmcraft.png" alt="" width="32" height="32"> | **FilmCraft** | **Video editing, color and sound · you are here** | [GitHub](https://github.com/storytold/filmcraft) | [Website](https://getartcraft.com/apps/filmcraft) |
-| <img src="https://raw.githubusercontent.com/storytold/lightcraft/main/assets/app-icon/hicolor/64x64/apps/ai.storyteller.lightcraft.png" alt="" width="32" height="32"> | **LightCraft** | Photo library and raw development | [GitHub](https://github.com/storytold/lightcraft) | [Website](https://getartcraft.com/apps/lightcraft) |
-| <img src="https://raw.githubusercontent.com/storytold/pdfcraft/main/assets/app-icon/hicolor/64x64/apps/ai.storyteller.pdfcraft.png" alt="" width="32" height="32"> | **PdfCraft** | Reading, organizing and protecting PDFs | [GitHub](https://github.com/storytold/pdfcraft) | [Website](https://getartcraft.com/apps/pdfcraft) |
-| <img src="https://raw.githubusercontent.com/storytold/effectcraft/main/assets/app-icon/hicolor/64x64/apps/ai.storyteller.effectcraft.png" alt="" width="32" height="32"> | **EffectCraft** | Motion graphics and visual effects | [GitHub](https://github.com/storytold/effectcraft) | [Website](https://getartcraft.com/apps/effectcraft) |
-| <img src="https://raw.githubusercontent.com/storytold/designcraft/main/assets/app-icon/hicolor/64x64/apps/ai.storyteller.designcraft.png" alt="" width="32" height="32"> | **DesignCraft** | Page layout and publishing | [GitHub](https://github.com/storytold/designcraft) | [Website](https://getartcraft.com/apps/designcraft) |
+| <img src="https://raw.githubusercontent.com/storytold/photocraft/main/assets/app-icon/hicolor/64x64/apps/ai.storyteller.photocraft.png" alt="" width="32" height="32"> | **PhotoCraft** | Edição de imagens: camadas, máscaras, texto e arquivos PSD de verdade | [GitHub](https://github.com/storytold/photocraft) | [Site](https://getartcraft.com/apps/photocraft) |
+| <img src="https://raw.githubusercontent.com/storytold/vectorcraft/main/assets/app-icon/hicolor/64x64/apps/ai.storyteller.vectorcraft.png" alt="" width="32" height="32"> | **VectorCraft** | Ilustração vetorial | [GitHub](https://github.com/storytold/vectorcraft) | [Site](https://getartcraft.com/apps/vectorcraft) |
+| <img src="https://raw.githubusercontent.com/storytold/filmcraft/main/assets/app-icon/hicolor/64x64/apps/ai.storyteller.filmcraft.png" alt="" width="32" height="32"> | **FilmCraft** | **Edição de vídeo, cor e som · você está aqui** | [GitHub](https://github.com/storytold/filmcraft) | [Site](https://getartcraft.com/apps/filmcraft) |
+| <img src="https://raw.githubusercontent.com/storytold/lightcraft/main/assets/app-icon/hicolor/64x64/apps/ai.storyteller.lightcraft.png" alt="" width="32" height="32"> | **LightCraft** | Biblioteca de fotos e revelação de raw | [GitHub](https://github.com/storytold/lightcraft) | [Site](https://getartcraft.com/apps/lightcraft) |
+| <img src="https://raw.githubusercontent.com/storytold/pdfcraft/main/assets/app-icon/hicolor/64x64/apps/ai.storyteller.pdfcraft.png" alt="" width="32" height="32"> | **PdfCraft** | Leitura, organização e proteção de PDFs | [GitHub](https://github.com/storytold/pdfcraft) | [Site](https://getartcraft.com/apps/pdfcraft) |
+| <img src="https://raw.githubusercontent.com/storytold/effectcraft/main/assets/app-icon/hicolor/64x64/apps/ai.storyteller.effectcraft.png" alt="" width="32" height="32"> | **EffectCraft** | Motion graphics e efeitos visuais | [GitHub](https://github.com/storytold/effectcraft) | [Site](https://getartcraft.com/apps/effectcraft) |
+| <img src="https://raw.githubusercontent.com/storytold/designcraft/main/assets/app-icon/hicolor/64x64/apps/ai.storyteller.designcraft.png" alt="" width="32" height="32"> | **DesignCraft** | Diagramação e publicação | [GitHub](https://github.com/storytold/designcraft) | [Site](https://getartcraft.com/apps/designcraft) |
 
-And [**ArtCraft**](https://getartcraft.com/) itself, our AI image and video studio for artists who want real control.
+E o próprio [**ArtCraft**](https://getartcraft.com/), nosso estúdio de imagem e vídeo com IA para artistas que querem controle de verdade.
 
 <br>
 
 <p align="center">
-  <a href="https://discord.gg/artcraft"><img alt="Join the ArtCraft community on Discord" src="https://img.shields.io/badge/Join%20us%20on%20Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" height="40"></a>
+  <a href="https://discord.gg/artcraft"><img alt="Entre na comunidade ArtCraft no Discord" src="https://img.shields.io/badge/Join%20us%20on%20Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" height="40"></a>
 </p>
 
-<h3 align="center">Come make things with us</h3>
+<h3 align="center">Venha criar com a gente</h3>
 
 <p align="center">
-  Our Discord is where artists of every kind hang out: people who paint, shoot, draw, cut film,
-  set type, and people still figuring out what they like to make. Share what you're working on,
-  ask for help, tell us what's broken, or tell us what you wish these tools could do.
-  Whatever your medium and however long you've been at it, you're welcome here.
+  Nosso Discord é onde artistas de todo tipo se encontram: gente que pinta, fotografa, desenha, edita filmes,
+  faz tipografia, e gente que ainda está descobrindo o que gosta de criar. Mostre o que você está fazendo,
+  peça ajuda, conte o que está quebrado ou o que você gostaria que essas ferramentas fizessem.
+  Qualquer que seja seu meio e há quanto tempo você está nisso, você é bem-vindo aqui.
 </p>
 
 <p align="center">
   <a href="https://discord.gg/artcraft"><b>discord.gg/artcraft</b></a> ·
   <a href="https://getartcraft.com/">getartcraft.com</a> ·
-  <a href="https://getartcraft.com/apps">The Crafting Apps</a> ·
+  <a href="https://getartcraft.com/apps">Os Crafting Apps</a> ·
   <a href="https://getartcraft.com/apps/filmcraft">FilmCraft</a>
 </p>
 
 <br>
 
-## License and credits
+## Licença e créditos
 
-FilmCraft is dual-licensed under [MIT](LICENSE-MIT) or [Apache-2.0](LICENSE-APACHE), at your option.
-Copyright (c) 2026 ArtCraft Team and the FilmCraft contributors. Required notices are in [NOTICE](NOTICE).
+O FilmCraft tem licença dupla [MIT](LICENSE-MIT) ou [Apache-2.0](LICENSE-APACHE), à sua escolha.
+Copyright (c) 2026 ArtCraft Team e colaboradores do FilmCraft. Os avisos obrigatórios estão em [NOTICE](NOTICE).
 
-Bundled fonts, icons, images and other assets keep their own open licenses; each one is listed
-with its author, source and license in [ATTRIBUTION.md](ATTRIBUTION.md). Builds made with
-[craft-fonts](https://github.com/storytold/craft-fonts) (all official releases) also embed its fonts
-(OFL-1.1), listed in its [ATTRIBUTION.md](https://github.com/storytold/craft-fonts/blob/main/ATTRIBUTION.md).
+Fontes, ícones, imagens e outros recursos incluídos mantêm suas próprias licenças abertas; cada um está listado
+com autor, fonte e licença em [ATTRIBUTION.md](ATTRIBUTION.md). As builds feitas com o
+[craft-fonts](https://github.com/storytold/craft-fonts) (todas as releases oficiais) também incorporam suas fontes
+(OFL-1.1), listadas no [ATTRIBUTION.md](https://github.com/storytold/craft-fonts/blob/main/ATTRIBUTION.md) dele.
 
-**Footage and music in the screenshots:** NASA's Apollo 11 film and television footage from [images.nasa.gov](https://images.nasa.gov) (launch, Launch Control Center, lunar surface and recovery) and the Apollo 11 air-to-ground voice transcript, all US Government works in the public domain (NASA does not endorse this project); *Night of the Living Dead* (1968), *Carnival of Souls* (1962) and *Charade* (1963), all in the US public domain; *Earth Views from the ISS* by NASA; Chopin's Nocturne Op. 48 No. 1 and Ballade No. 1, performed for Musopen and released under CC0. The media itself is not in this repository. Sources and details for every asset are in [ATTRIBUTION.md](ATTRIBUTION.md).
+**Imagens e músicas das capturas:** imagens de filme e televisão da Apollo 11 da NASA em [images.nasa.gov](https://images.nasa.gov) (lançamento, Centro de Controle de Lançamento, superfície lunar e resgate) e a transcrição de voz ar-terra da Apollo 11, todas obras do governo dos EUA em domínio público (a NASA não endossa este projeto); *A Noite dos Mortos-Vivos* (1968), *Carnival of Souls* (1962) e *Charada* (1963), todos em domínio público nos EUA; *Earth Views from the ISS*, da NASA; o Noturno Op. 48 nº 1 e a Balada nº 1 de Chopin, executados para o Musopen e publicados sob CC0. As mídias em si não estão neste repositório. Fontes e detalhes de cada recurso estão em [ATTRIBUTION.md](ATTRIBUTION.md).
 
-FilmCraft is an independent implementation. It contains no Adobe code, icons, images, presets or LUTs, and no GPL or LGPL code; every icon is drawn in code and every asset is openly licensed and attributed ([AGENTS.md](AGENTS.md)), apart from the ArtCraft name and logos, which are trademarks of the ArtCraft Team used under [`docs/brand/LICENSE-brand.txt`](docs/brand/LICENSE-brand.txt). ffmpeg is used only as an external test oracle.
+O FilmCraft é uma implementação independente. Não contém código, ícones, imagens, predefinições ou LUTs da Adobe, nem código GPL ou LGPL; todo ícone é desenhado em código e todo recurso tem licença aberta e atribuição ([AGENTS.md](AGENTS.md)), com exceção do nome e dos logotipos ArtCraft, que são marcas registradas da ArtCraft Team usadas conforme [`docs/brand/LICENSE-brand.txt`](docs/brand/LICENSE-brand.txt). O ffmpeg é usado só como oráculo de testes externo.
 
-The ArtCraft name, wordmark and logos in [`docs/brand/`](docs/brand/) are trademarks of the
-ArtCraft Team and are not covered by this license. They may be used only unmodified, and only as
-part of this repository and FilmCraft, under [`docs/brand/LICENSE-brand.txt`](docs/brand/LICENSE-brand.txt).
-Forks and modified versions must remove them.
+O nome, o logotipo e as marcas ArtCraft em [`docs/brand/`](docs/brand/) são marcas registradas da
+ArtCraft Team e não estão cobertos por esta licença. Só podem ser usados sem modificação, e apenas como
+parte deste repositório e do FilmCraft, conforme [`docs/brand/LICENSE-brand.txt`](docs/brand/LICENSE-brand.txt).
+Forks e versões modificadas devem removê-los.
 
-<sub>Adobe, Photoshop, Illustrator, Premiere Pro, Lightroom, Acrobat, After Effects and InDesign are trademarks or registered trademarks of Adobe Inc. in the United States and/or other countries. FilmCraft is an independent, open-source project and is not affiliated with, sponsored by or endorsed by Adobe Inc.; these names are used only to describe the workflows it is compatible with.</sub>
+<sub>Adobe, Photoshop, Illustrator, Premiere Pro, Lightroom, Acrobat, After Effects e InDesign são marcas comerciais ou registradas da Adobe Inc. nos Estados Unidos e/ou em outros países. O FilmCraft é um projeto independente e de código aberto, sem afiliação, patrocínio ou endosso da Adobe Inc.; esses nomes são usados só para descrever os fluxos de trabalho com que ele é compatível.</sub>
 
 <br>
 
 <p align="center">
-  <a href="https://getartcraft.com/"><img alt="ArtCraft" src="docs/brand/artcraft-mark.svg" width="28"></a><br>
-  <sub>Made by the <a href="https://getartcraft.com/">ArtCraft</a> team and community.</sub>
+  <sub>Feito pela equipe e pela comunidade <a href="https://getartcraft.com/">ArtCraft</a>.</sub>
 </p>
 
-## Star history
+## Histórico de estrelas
 
 [![Star History Chart](https://api.star-history.com/svg?repos=storytold/filmcraft&type=Date&legend=top-left)](https://www.star-history.com/?repos=storytold%2Ffilmcraft&type=date&legend=top-left)
